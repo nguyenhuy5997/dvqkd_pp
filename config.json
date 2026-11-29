@@ -1,0 +1,33 @@
+{
+  "_comment": "Tham so CONG KHAI cua giao thuc, Alice va Bob doc cung mot file. Thu tu cuong do: [mu1 (tin hieu), mu2 (moi), mu3 (gan chan khong)].",
+  "protocol": {
+    "mu": [
+      0.5,
+      0.1,
+      0.0002
+    ],
+    "p_mu": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "p_X_alice": 0.25,
+    "p_X_bob": 0.25,
+    "eps_sec": 1e-09,
+    "eps_cor": 1e-15,
+    "cascade_passes": 4,
+    "auth_tag_bytes": 16
+  },
+  "simulation": {
+    "_comment": "Chi dung cho bo mo phong pha luong tu. Phan mem hau xu ly KHONG doc phan nay.",
+    "n_blocks": 2,
+    "pulses_per_block": 100000000,
+    "fiber_km": 25.0,
+    "fiber_db_per_km": 0.2,
+    "detector_efficiency": 0.2,
+    "dark_count_prob": 2e-06,
+    "misalignment_error": 0.015,
+    "auth_seed_bytes": 65536,
+    "seed": 12345
+  }
+}

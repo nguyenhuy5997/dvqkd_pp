@@ -1,0 +1,8 @@
+# Generated raw data (large) and the shared authentication seed (secret)
+data/
+# Run outputs: keys, reports, traces
+out/
+# Build artifacts
+c/build/
+__pycache__/
+*.pyc
